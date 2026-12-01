@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-pleading-draft-hero-en-dark.webp">
-  <img src="docs/assets/dsh-pleading-draft-hero-en-light.webp" width="100%" alt="dsh-pleading-draft banner: left, the plugin name, two value lines (four elements checked column by column; name the row, the gap and the fix) and the subtitle; right, claim 1 as four element tiles — claim, fact, evidence, legal basis — with the factual-basis tile empty and flagged by PL-001, the amount 1,250,000 tied to its deadline by PL-004, and the sample summary error 0 / warn 1 / info 0 / skipped 0">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-hero-en-light.webp" width="100%" alt="dsh-pleading-draft banner: left, the plugin name, two value lines (four elements checked column by column; name the row, the gap and the fix) and the subtitle; right, claim 1 as four element tiles — claim, fact, evidence, legal basis — with the factual-basis tile empty and flagged by PL-001, the amount 1,250,000 tied to its deadline by PL-004, and the sample summary error 0 / warn 1 / info 0 / skipped 0">
 </picture>
 
 # dsh-pleading-draft
@@ -49,8 +49,8 @@ It does not decide whether a claim will succeed, whether it is time-barred, whet
 - **What you get back**: a list of "which row, which column, what is missing, how to fix it"; every check that could not run is listed in `skipped` with its reason.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-pleading-draft-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-pleading-draft-flow-v5-light.svg" width="100%" alt="dsh-pleading-draft structure: one read-only element register set as seven vertical columns (elementNo, claim, fact, evidence, law, amount, deadline). Each column foot carries the rule that reads it and this run's outcome — PL-006 unique, PL-007 containsAny, PL-001 presence, PL-002 presence, PL-003 presence — while PL-004 conditionalPresence spans the amount and deadline columns. The header band is checked by PL-005 on plaintiff and defendant. The factual-basis cell is empty, which is the single warn on row 1. The bar below is the report: issues[] 1, skipped[] 0, error 0 / warn 1 / info 0, markdown + reportJson; a check that cannot run is listed rather than passed silently, and the verdict stays with the reviewer.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-flow-v5-light.svg" width="100%" alt="dsh-pleading-draft structure: one read-only element register set as seven vertical columns (elementNo, claim, fact, evidence, law, amount, deadline). Each column foot carries the rule that reads it and this run's outcome — PL-006 unique, PL-007 containsAny, PL-001 presence, PL-002 presence, PL-003 presence — while PL-004 conditionalPresence spans the amount and deadline columns. The header band is checked by PL-005 on plaintiff and defendant. The factual-basis cell is empty, which is the single warn on row 1. The bar below is the report: issues[] 1, skipped[] 0, error 0 / warn 1 / info 0, markdown + reportJson; a check that cannot run is listed rather than passed silently, and the verdict stays with the reviewer.">
 </picture>
 
 ## Three-step setup
@@ -126,7 +126,7 @@ Every PerryLink plugin is listed in the built-in DSH Desktop market: **Market �
 
 ### Examples
 
-![dsh-pleading-draft: real terminal run](docs/assets/dsh-pleading-draft-demo.gif)
+![dsh-pleading-draft: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-demo.gif)
 
 *Animated replay of a real run recorded in this repository.*
 

@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-pleading-draft-hero-en-dark.webp">
-  <img src="docs/assets/dsh-pleading-draft-hero-en-light.webp" width="100%" alt="dsh-pleading-draft बैनर: बाएँ, प्लगइन का नाम, दो मूल्य-पंक्तियाँ और विवरण; दाएँ, दावा 1 चार तत्व-कार्डों में — दावा, तथ्य-आधार, साक्ष्य, विधिक आधार — तथ्य-आधार खाली और PL-001 से चिह्नित, राशि 1,250,000 PL-004 से अवधि से जुड़ी, और नमूना सारांश error 0 / warn 1 / info 0 / skipped 0">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-hero-en-light.webp" width="100%" alt="dsh-pleading-draft बैनर: बाएँ, प्लगइन का नाम, दो मूल्य-पंक्तियाँ और विवरण; दाएँ, दावा 1 चार तत्व-कार्डों में — दावा, तथ्य-आधार, साक्ष्य, विधिक आधार — तथ्य-आधार खाली और PL-001 से चिह्नित, राशि 1,250,000 PL-004 से अवधि से जुड़ी, और नमूना सारांश error 0 / warn 1 / info 0 / skipped 0">
 </picture>
 
 # dsh-pleading-draft
@@ -47,11 +47,11 @@ dsh plugin --profile <name> add dsh-pleading-draft
 - **आपको क्या मिलता है**: «कौन-सी पंक्ति, कौन-सा कॉलम, क्या अनुपस्थित है और कैसे सुधारें» की सूची; जो जाँच नहीं चल सकी वह `skipped` में कारण के साथ दर्ज होती है।
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-pleading-draft-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-pleading-draft-flow-v5-light.svg" width="100%" alt="dsh-pleading-draft संरचना: एक केवल-पढ़ने योग्य तत्व सूची सात ऊर्ध्वाधर कॉलमों में (elementNo, claim, fact, evidence, law, amount, deadline)। प्रत्येक कॉलम के तल पर वह नियम है जो उसे पढ़ता है और इस रन का परिणाम — PL-006 unique, PL-007 containsAny, PL-001 presence, PL-002 presence, PL-003 presence — जबकि PL-004 conditionalPresence राशि और अवधि दोनों कॉलमों पर फैला है। शीर्षक को PL-005 वादी और प्रतिवादी पर जाँचता है। तथ्य-आधार का खाना खाली है, जो पंक्ति 1 का एकमात्र warn है। नीचे की पट्टी रिपोर्ट है: issues[] 1, skipped[] 0, error 0 / warn 1 / info 0, markdown + reportJson; जो जाँच नहीं चल सकती वह सूचीबद्ध होती है, पास नहीं मानी जाती; निर्णय समीक्षक के पास रहता है।">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-flow-v5-light.svg" width="100%" alt="dsh-pleading-draft संरचना: एक केवल-पढ़ने योग्य तत्व सूची सात ऊर्ध्वाधर कॉलमों में (elementNo, claim, fact, evidence, law, amount, deadline)। प्रत्येक कॉलम के तल पर वह नियम है जो उसे पढ़ता है और इस रन का परिणाम — PL-006 unique, PL-007 containsAny, PL-001 presence, PL-002 presence, PL-003 presence — जबकि PL-004 conditionalPresence राशि और अवधि दोनों कॉलमों पर फैला है। शीर्षक को PL-005 वादी और प्रतिवादी पर जाँचता है। तथ्य-आधार का खाना खाली है, जो पंक्ति 1 का एकमात्र warn है। नीचे की पट्टी रिपोर्ट है: issues[] 1, skipped[] 0, error 0 / warn 1 / info 0, markdown + reportJson; जो जाँच नहीं चल सकती वह सूचीबद्ध होती है, पास नहीं मानी जाती; निर्णय समीक्षक के पास रहता है।">
 </picture>
 
-![dsh-pleading-draft का असली टर्मिनल रन](docs/assets/dsh-pleading-draft-demo.gif)
+![dsh-pleading-draft का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-demo.gif)
 
 *इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
 

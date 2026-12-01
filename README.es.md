@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-pleading-draft-hero-en-dark.webp">
-  <img src="docs/assets/dsh-pleading-draft-hero-en-light.webp" width="100%" alt="Banner de dsh-pleading-draft: a la izquierda, el nombre del complemento, dos líneas de valor y la descripción; a la derecha, la pretensión 1 como cuatro fichas — pretensión, base fáctica, pruebas, fundamento jurídico — con la base fáctica vacía y marcada por PL-001, el importe 1.250.000 unido a su plazo por PL-004, y el resumen de la muestra error 0 / warn 1 / info 0 / skipped 0">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-hero-en-light.webp" width="100%" alt="Banner de dsh-pleading-draft: a la izquierda, el nombre del complemento, dos líneas de valor y la descripción; a la derecha, la pretensión 1 como cuatro fichas — pretensión, base fáctica, pruebas, fundamento jurídico — con la base fáctica vacía y marcada por PL-001, el importe 1.250.000 unido a su plazo por PL-004, y el resumen de la muestra error 0 / warn 1 / info 0 / skipped 0">
 </picture>
 
 # dsh-pleading-draft
@@ -47,11 +47,11 @@ No decide si una pretensión prosperará, si ha prescrito, si la competencia es 
 - **Qué recibe**: una lista de «qué fila, qué columna, qué falta y cómo corregirlo»; cada comprobación que no pudo ejecutarse se enumera en `skipped` con su motivo.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-pleading-draft-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-pleading-draft-flow-v5-light.svg" width="100%" alt="Estructura de dsh-pleading-draft: una lista de elementos de solo lectura dispuesta en siete columnas verticales (elementNo, claim, fact, evidence, law, amount, deadline). Al pie de cada columna está la regla que la lee y el resultado de esta ejecución —PL-006 unique, PL-007 containsAny, PL-001 presence, PL-002 presence, PL-003 presence—, mientras que PL-004 conditionalPresence abarca las columnas de importe y plazo. La cabecera la comprueba PL-005 sobre demandante y demandado. La celda de base fáctica está vacía: es el único warn de la fila 1. La barra inferior es el informe: issues[] 1, skipped[] 0, error 0 / warn 1 / info 0, markdown + reportJson; una comprobación que no puede ejecutarse se enumera y nunca se lee como aprobada; la conclusión queda en el revisor.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-flow-v5-light.svg" width="100%" alt="Estructura de dsh-pleading-draft: una lista de elementos de solo lectura dispuesta en siete columnas verticales (elementNo, claim, fact, evidence, law, amount, deadline). Al pie de cada columna está la regla que la lee y el resultado de esta ejecución —PL-006 unique, PL-007 containsAny, PL-001 presence, PL-002 presence, PL-003 presence—, mientras que PL-004 conditionalPresence abarca las columnas de importe y plazo. La cabecera la comprueba PL-005 sobre demandante y demandado. La celda de base fáctica está vacía: es el único warn de la fila 1. La barra inferior es el informe: issues[] 1, skipped[] 0, error 0 / warn 1 / info 0, markdown + reportJson; una comprobación que no puede ejecutarse se enumera y nunca se lee como aprobada; la conclusión queda en el revisor.">
 </picture>
 
-![dsh-pleading-draft: ejecución real de terminal](docs/assets/dsh-pleading-draft-demo.gif)
+![dsh-pleading-draft: ejecución real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-demo.gif)
 
 *Repetición animada de una ejecución real registrada en este repositorio.*
 

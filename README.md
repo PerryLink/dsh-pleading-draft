@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-pleading-draft-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-pleading-draft-hero-zh-light.webp" width="100%" alt="dsh-pleading-draft 横幅：左侧是插件名、两行价值句「每项诉请，四要素逐栏核对」「差什么、怎么补，指到行与栏」与说明；右侧是第 1 项诉请的四要素——诉讼请求、事实依据、证据、法律依据，其中事实依据栏为空并被 PL-001 报出，金额 1,250,000 与期限「本判决生效之日起十日内」由 PL-004 连接；底部是样例运行的 error 0 / warn 1 / info 0 / skipped 0">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-hero-zh-light.webp" width="100%" alt="dsh-pleading-draft 横幅：左侧是插件名、两行价值句「每项诉请，四要素逐栏核对」「差什么、怎么补，指到行与栏」与说明；右侧是第 1 项诉请的四要素——诉讼请求、事实依据、证据、法律依据，其中事实依据栏为空并被 PL-001 报出，金额 1,250,000 与期限「本判决生效之日起十日内」由 PL-004 连接；底部是样例运行的 error 0 / warn 1 / info 0 / skipped 0">
 </picture>
 
 # dsh-pleading-draft
@@ -40,7 +40,7 @@ dsh plugin --profile <name> add dsh-pleading-draft
 
 ## 它是什么
 
-![dsh-pleading-draft 真实终端运行](docs/assets/dsh-pleading-draft-demo.gif)
+![dsh-pleading-draft 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-demo.gif)
 
 *本仓库一次真实运行的动图回放。*
 
@@ -53,8 +53,8 @@ dsh plugin --profile <name> add dsh-pleading-draft
 - **它交什么**：一份「哪一行、哪一栏、差什么、怎么补」的清单；没能执行的检查逐条列入 `skipped` 并写明原因。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-pleading-draft-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-pleading-draft-flow-v5-light.svg" width="100%" alt="dsh-pleading-draft 结构图：一份只读的起诉状要素核对表竖排成七栏——序号、诉讼请求、事实依据、证据、法律依据、金额、期限；每栏底部挂着读取该栏的规则与本次结果（PL-006 unique、PL-007 containsAny、PL-001 presence、PL-002 presence、PL-003 presence，PL-004 conditionalPresence 横跨金额与期限两栏）；表头由 PL-005 在表头带上核对原告与被告；事实依据栏留空，PL-001 报出第 1 行一条 warn；底部报告条给出 issues[] 1、skipped[] 0、error 0 / warn 1 / info 0 与 markdown + reportJson，未执行的检查永远单独列出，结论留给复核人">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-flow-v5-light.svg" width="100%" alt="dsh-pleading-draft 结构图：一份只读的起诉状要素核对表竖排成七栏——序号、诉讼请求、事实依据、证据、法律依据、金额、期限；每栏底部挂着读取该栏的规则与本次结果（PL-006 unique、PL-007 containsAny、PL-001 presence、PL-002 presence、PL-003 presence，PL-004 conditionalPresence 横跨金额与期限两栏）；表头由 PL-005 在表头带上核对原告与被告；事实依据栏留空，PL-001 报出第 1 行一条 warn；底部报告条给出 issues[] 1、skipped[] 0、error 0 / warn 1 / info 0 与 markdown + reportJson，未执行的检查永远单独列出，结论留给复核人">
 </picture>
 
 ## 三步上手
