@@ -11,7 +11,9 @@
 
 Un plugin de verificación solo de datos para DeepSeek Harness: lee una lista de elementos de la demanda (la cabecera del caso más una fila por pretensión), aplica el paquete de reglas versionado que incluye y enumera únicamente las divergencias que puede señalar dentro del material; nunca emite un juicio de cumplimiento ni una declaración de responsabilidad.
 
-Última verificación: DeepSeek Harness `dsh-v0.2.3-alpha.1` (2026-11-22).
+Última verificación: DeepSeek Harness.
+
+Última verificación: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
 
 [Instalar](#instalación-en-tres-pasos) · [Configuración](#configuración) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
