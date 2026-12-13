@@ -1,11 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-hero-en-light.webp" width="100%" alt="Banner de dsh-pleading-draft: a la izquierda, el nombre del complemento, dos líneas de valor y la descripción; a la derecha, la pretensión 1 como cuatro fichas — pretensión, base fáctica, pruebas, fundamento jurídico — con la base fáctica vacía y marcada por PL-001, el importe 1.250.000 unido a su plazo por PL-004, y el resumen de la muestra error 0 / warn 1 / info 0 / skipped 0">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-tool-card-2026-12-13.png" width="100%" alt="Tarjeta real del resultado de dsh-pleading-draft: la llamada pleading_draft expandida en la interfaz web de DeepSeek Harness, con sus argumentos de entrada y el informe de salida real">
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): representación de la interfaz web del resultado de <code>pleading_draft</code> — la ruta absoluta de la demanda de muestra como entrada y el informe Markdown real de la herramienta como salida (PL-001: la fila 1 tiene «fact» vacío, nivel warn; se ejecutaron todas las comprobaciones declaradas por el paquete de reglas). La sesión es un fixture construido a partir de la salida real de la herramienta y cargado por el host, no un mockup.</sub>
 
 # dsh-pleading-draft
+
+Versión actual `0.2.20`.
 
 **Comprueba la completitud y la coherencia interna de una lista de elementos de la demanda: obtiene una lista de qué fila, qué columna y qué corregir; la decisión queda en el revisor.**
 
@@ -333,6 +334,8 @@ El plugin es **solo de datos**: `src/model.ts` declara la forma de la tabla, `sr
 node samples/quickstart/run.mjs --json
 # => {"tool":"pleading_draft","issueCount":1,"summary":{"error":0,"warn":1,"info":0},"skippedCount":0}
 ```
+
+El hero del README es ahora una **captura real de la tarjeta de resultado de la herramienta**, `docs/assets/dsh-pleading-draft-tool-card-2026-12-13.png`: la salida real de la herramienta sobre la muestra incluida en `samples/quickstart` se convirtió con `make-session.mjs` en una sesión fixture v4 validada por el host, la renderizó la interfaz web de DSH v0.3.0-rc.1 en un `DSH_HOME` aislado y se capturó con Playwright (2026-12-13; tubería de captura: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)). Los banners hero antiguos generados, el diagrama de flujo y las imágenes de demostración permanecen en `docs/assets/` para enlaces externos.
 
 La entrada del ejemplo está en `samples/quickstart/input/`, la salida esperada en `samples/quickstart/expected/result.json` y una captura en `docs/assets/quickstart.png`. Las imágenes del README las genera programáticamente [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Pillow para el hero, SVG escrito a mano para el diagrama de estructura) y es seguro volver a ejecutarlo: escribe `docs/assets/dsh-pleading-draft-hero-{zh,en}-{light,dark}.webp` y `docs/assets/dsh-pleading-draft-flow-v5-{light,dark}.svg`. El diagrama de flujo antiguo de una sola piel y las imágenes de demo permanecen en `docs/assets/` para enlaces externos, mientras que los README solo referencian el nuevo hero y flow-v5.
 

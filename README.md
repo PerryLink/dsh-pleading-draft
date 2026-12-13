@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-hero-zh-light.webp" width="100%" alt="dsh-pleading-draft 横幅：左侧是插件名、两行价值句「每项诉请，四要素逐栏核对」「差什么、怎么补，指到行与栏」与说明；右侧是第 1 项诉请的四要素——诉讼请求、事实依据、证据、法律依据，其中事实依据栏为空并被 PL-001 报出，金额 1,250,000 与期限「本判决生效之日起十日内」由 PL-004 连接；底部是样例运行的 error 0 / warn 1 / info 0 / skipped 0">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-tool-card-2026-12-13.png" width="100%" alt="dsh-pleading-draft 真实工具结果卡片：DeepSeek Harness Web UI 中 pleading_draft 工具调用展开后的输入参数与真实输出报告">
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：Web UI 对 <code>pleading_draft</code> 工具结果的真实渲染——输入是样例起诉状的绝对路径，输出是工具真实返回的 Markdown 核对报告（PL-001：第 1 行「fact」为空，级别 warn；规则集声明的全部检查项均已执行）。会话由真实工具输出构造成 fixture，再交给宿主读取与渲染，非示意图。</sub>
 
 # dsh-pleading-draft
 
-当前版本 `0.2.19`。
+当前版本 `0.2.20`。
 
 **核对起诉状要素核对表的齐备与自洽——输出「哪一行、哪一栏、差什么、怎么补」的清单，结论留给复核人。**
 
@@ -335,6 +334,8 @@ pnpm pack                                           # 发布 tarball
 node samples/quickstart/run.mjs --json
 # => {"tool":"pleading_draft","issueCount":1,"summary":{"error":0,"warn":1,"info":0},"skippedCount":0}
 ```
+
+README 的 hero 已换成**真实工具结果截图** `docs/assets/dsh-pleading-draft-tool-card-2026-12-13.png`：工具在 `samples/quickstart` 自带样例上的真实输出经 `make-session.mjs` 构造成宿主校验通过的 v4 会话 fixture，再由隔离 `DSH_HOME` 中的 DSH v0.3.0-rc.1 Web UI 渲染并用 Playwright 截图（2026-12-13；采集管线见 [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)）。程序生成的旧 hero、流程图与演示图保留在 `docs/assets/` 供外链使用。
 
 样例输入在 `samples/quickstart/input/`，期望输出在 `samples/quickstart/expected/result.json`，截图见 `docs/assets/quickstart.png`。README 配图由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成（Pillow 画 hero，手写 SVG 画结构图），可重复执行：输出 `docs/assets/dsh-pleading-draft-hero-{zh,en}-{light,dark}.webp` 与 `docs/assets/dsh-pleading-draft-flow-v5-{light,dark}.svg`。旧的单版流程图与演示图保留在 `docs/assets/` 供外链使用，README 只引用新生成的 hero 与 flow-v5。
 

@@ -1,11 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-hero-en-light.webp" width="100%" alt="dsh-pleading-draft बैनर: बाएँ, प्लगइन का नाम, दो मूल्य-पंक्तियाँ और विवरण; दाएँ, दावा 1 चार तत्व-कार्डों में — दावा, तथ्य-आधार, साक्ष्य, विधिक आधार — तथ्य-आधार खाली और PL-001 से चिह्नित, राशि 1,250,000 PL-004 से अवधि से जुड़ी, और नमूना सारांश error 0 / warn 1 / info 0 / skipped 0">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-tool-card-2026-12-13.png" width="100%" alt="dsh-pleading-draft का वास्तविक टूल-परिणाम कार्ड: DeepSeek Harness Web UI में pleading_draft कॉल खुला हुआ, उसके इनपुट आर्ग्युमेंट और टूल की वास्तविक आउटपुट रिपोर्ट">
+
+<sub>वास्तविक स्क्रीनशॉट (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): <code>pleading_draft</code> टूल-परिणाम का Web UI रेंडर — इनपुट में नमूना वाद-पत्र का निरपेक्ष पाथ और आउटपुट में टूल की वास्तविक Markdown जाँच रिपोर्ट (PL-001: पंक्ति 1 में "fact" खाली, स्तर warn; नियम-पैक की सभी घोषित जाँचें चलीं)। सत्र वास्तविक टूल-आउटपुट से बनाए fixture से लोड हुआ, कोई mockup नहीं।</sub>
 
 # dsh-pleading-draft
+
+वर्तमान संस्करण `0.2.20`।
 
 **वाद-पत्र के तत्वों की सूची की पूर्णता और आंतरिक सुसंगति की जाँच करें — आपको यह सूची मिलती है कि कौन-सी पंक्ति, कौन-सा कॉलम और क्या सुधारना है; निर्णय समीक्षक के पास रहता है।**
 
@@ -333,6 +334,8 @@ pnpm pack                                           # प्रकाशित t
 node samples/quickstart/run.mjs --json
 # => {"tool":"pleading_draft","issueCount":1,"summary":{"error":0,"warn":1,"info":0},"skippedCount":0}
 ```
+
+README का hero अब **वास्तविक टूल-परिणाम स्क्रीनशॉट** है, `docs/assets/dsh-pleading-draft-tool-card-2026-12-13.png`: शामिल `samples/quickstart` नमूने पर टूल का वास्तविक आउटपुट `make-session.mjs` से होस्ट द्वारा सत्यापित v4 सत्र fixture बनाया गया, अलग `DSH_HOME` में DSH v0.3.0-rc.1 Web UI ने उसे रेंडर किया और Playwright से स्क्रीनशॉट लिया गया (2026-12-13; कैप्चर पाइपलाइन: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md))। पुराने प्रोग्रामेटिक hero, फ़्लो डायग्राम और डेमो चित्र बाहरी लिंक के लिए `docs/assets/` में बने रहते हैं।
 
 नमूना इनपुट `samples/quickstart/input/` में, अपेक्षित आउटपुट `samples/quickstart/expected/result.json` में और स्क्रीनशॉट `docs/assets/quickstart.png` में है। README की छवियाँ [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (hero के लिए Pillow, संरचना आरेख के लिए हाथ से लिखा SVG) से क्रमादेशित रूप से बनती हैं और दोबारा चलाना सुरक्षित है: यह `docs/assets/dsh-pleading-draft-hero-{zh,en}-{light,dark}.webp` और `docs/assets/dsh-pleading-draft-flow-v5-{light,dark}.svg` लिखता है। पुराना एक-रूपीय प्रवाह आरेख और डेमो छवियाँ बाहरी लिंक के लिए `docs/assets/` में रहती हैं, जबकि README केवल नए hero और flow-v5 का संदर्भ देते हैं।
 
