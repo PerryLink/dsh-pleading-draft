@@ -7,7 +7,7 @@
 
 # dsh-pleading-draft
 
-当前版本 `0.2.18`。
+当前版本 `0.2.19`。
 
 **核对起诉状要素核对表的齐备与自洽——输出「哪一行、哪一栏、差什么、怎么补」的清单，结论留给复核人。**
 
@@ -40,9 +40,9 @@ dsh plugin --profile <name> add dsh-pleading-draft
 
 ## 它是什么
 
-![dsh-pleading-draft 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-demo.gif)
+![dsh-pleading-draft 终端输出示意渲染](https://raw.githubusercontent.com/PerryLink/dsh-pleading-draft/main/docs/assets/dsh-pleading-draft-demo.gif)
 
-*本仓库一次真实运行的动图回放。*
+*示意动图（Illustrative mockup）：由本仓库真实命令输出渲染的示意帧，不是真实截图。*
 
 `dsh-pleading-draft` 读取一份起诉状（或申请书）要素核对表——案件表头加每项请求要素一行，含 `序号`、`诉讼请求`、`事实依据`、`证据`、`法律依据`、`金额`、`期限` 各栏——核对这份文书自身的齐备与自洽：每项诉请是否写明事实依据、是否指明证据、是否写明法律依据，写了金额的是否也写了履行期限，表头是否写明原告与被告，请求要素序号是否重复，诉请栏是否残留未替换的占位符。
 
