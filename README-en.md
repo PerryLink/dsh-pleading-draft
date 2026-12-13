@@ -291,7 +291,7 @@ The tool works in both `native` and `ptc` modes; for batch work (a whole directo
 - **`PL-004` does not fire on a declaration claim.** That is deliberate — the deadline is required only when an amount is stated.
 - **`PL-007` does not fire on a vague claim.** It catches placeholders, not imprecision.
 - **The plugin installs but the tool never appears.** Check that `main` resolves to `lib/index.mjs` and that `pnpm run build` produced it; a wrong `main` makes the loader skip the entry silently.
-- **`dsh plugin add` refuses the package as incompatible.** The peer range covers `0.1.x` and `0.2.x`; if your runtime sits outside it, grant an explicit exemption: `dsh plugin --profile <name> allow-version dsh-pleading-draft@0.1.0 --dsh-version <runtime> --accept-risk`
+- **`dsh plugin add` refuses the package as incompatible.** The peer range covers `0.1.x` and `0.2.x`; if your runtime sits outside it, grant an explicit exemption: `dsh plugin --profile <name> allow-version dsh-pleading-draft@<version> --dsh-version <runtime> --accept-risk`
 - **`check` reports `manifest-peers` as failed.** The static checker compares against a hard-coded peer range that predates the 0.2 line. The runtime enforces peer compatibility at install time, so the declared range is the correct one; this is a known upstream issue in `dsh-plugin-dev`.
 - **Times look shifted.** All arithmetic is wall-clock on the input strings, with no timezone conversion.
 

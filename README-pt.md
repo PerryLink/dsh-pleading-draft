@@ -291,7 +291,7 @@ A ferramenta funciona nos modos `native` e `ptc`; para lotes (um diretório inte
 - **`PL-004` não dispara num pedido declarativo.** É deliberado: o prazo só é exigido quando há montante.
 - **`PL-007` não dispara num pedido vago.** Deteta marcadores, não imprecisão.
 - **O plugin instala mas a ferramenta não aparece.** Confirme que `main` resolve para `lib/index.mjs` e que `pnpm run build` o gerou; um `main` errado faz o carregador ignorar a entrada em silêncio.
-- **`dsh plugin add` recusa o pacote por incompatibilidade.** A faixa de peers cobre `0.1.x` e `0.2.x`; se o seu runtime estiver fora dela, conceda uma isenção explícita: `dsh plugin --profile <name> allow-version dsh-pleading-draft@0.1.0 --dsh-version <runtime> --accept-risk`
+- **`dsh plugin add` recusa o pacote por incompatibilidade.** A faixa de peers cobre `0.1.x` e `0.2.x`; se o seu runtime estiver fora dela, conceda uma isenção explícita: `dsh plugin --profile <name> allow-version dsh-pleading-draft@<version> --dsh-version <runtime> --accept-risk`
 - **`check` informa `manifest-peers` como falha.** O verificador estático compara com uma faixa de peers codificada anterior à linha 0.2. O runtime aplica a compatibilidade de peers na instalação, pelo que a faixa declarada é a correta; é um problema conhecido do `dsh-plugin-dev`.
 - **Os horários parecem deslocados.** Toda a aritmética é de relógio de parede sobre as cadeias de entrada, sem conversão de fuso horário.
 
