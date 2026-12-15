@@ -6,7 +6,7 @@
 
 # dsh-pleading-draft
 
-Versão atual `0.2.20`.
+Versão atual `0.2.21`.
 
 **Verifica a completude e a coerência interna de uma lista de elementos da petição inicial: você recebe uma lista de qual linha, qual coluna e o que corrigir; a decisão fica com o revisor.**
 
