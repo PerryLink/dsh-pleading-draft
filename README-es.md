@@ -6,7 +6,7 @@
 
 # dsh-pleading-draft
 
-Versión actual `0.2.22`.
+Versión actual `0.2.23`.
 
 **Comprueba la completitud y la coherencia interna de una lista de elementos de la demanda: obtiene una lista de qué fila, qué columna y qué corregir; la decisión queda en el revisor.**
 
