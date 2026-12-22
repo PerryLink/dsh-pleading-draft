@@ -1,7 +1,7 @@
 {
   "name": "dsh-pleading-draft",
   "version": "0.2.24",
-  "description": "起诉状要素齐备性核对（按诉请、事实、证据、法条四要素核对文书齐备，仅提示差异，不作出定性结论）",
+  "description": "面向律师与法务人员的 DeepSeek Harness 纯本地核查插件：依据《民事诉讼法》核对起诉状要素核对表的事实依据、证据指向、法律依据、金额与履行期限配对、原被告表头、要素序号唯一性及占位符残留，输出逐行差异清单。",
   "type": "module",
   "main": "lib/index.mjs",
   "types": "lib/index.d.mts",
@@ -26,6 +26,7 @@
     "rules",
     "CHANGELOG.md",
     "SECURITY.md",
+    "docs/*.md",
     "docs/assets/quickstart.png",
     "docs/assets/dsh-pleading-draft-tool-card-2026-12-13.png",
     "samples",
@@ -63,11 +64,13 @@
   },
   "keywords": [
     "deepseek-harness",
-    "dsh",
     "dsh-plugin",
-    "cordis",
     "pleading",
-    "draft"
+    "litigation",
+    "civil-procedure",
+    "legal-audit",
+    "checker",
+    "offline"
   ],
   "author": {
     "name": "PerryLink"
