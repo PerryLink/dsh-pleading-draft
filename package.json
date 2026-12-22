@@ -1,6 +1,6 @@
 {
   "name": "dsh-pleading-draft",
-  "version": "0.2.24",
+  "version": "0.2.25",
   "description": "面向律师与法务人员的 DeepSeek Harness 纯本地核查插件：依据《民事诉讼法》核对起诉状要素核对表的事实依据、证据指向、法律依据、金额与履行期限配对、原被告表头、要素序号唯一性及占位符残留，输出逐行差异清单。",
   "type": "module",
   "main": "lib/index.mjs",
