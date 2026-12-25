@@ -176,3 +176,30 @@ export function evaluatePleadingDraft(
     disclaimer: '本结果仅为起诉状/答辩状起草形式预检参考，不构成正式法律意见或律师代理结论。',
   };
 }
+
+export const DRAFT_WATERMARK = 'DRAFT — UNREVIEWED';
+export const AI_ASSISTED_NOTICE = 'AI 辅助生成 · 未经执业律师复核，请勿直接提交法院';
+
+export interface PleadingExportOptions {
+  /** Host-only non-LLM offline release token; LLM-supplied confirmedBy strings are ignored. */
+  readonly hostReleaseToken?: string;
+  readonly expectedHostReleaseToken?: string;
+  readonly confirmedBy?: string;
+}
+
+export function sealPleadingExport(content: string, options: PleadingExportOptions = {}): {
+  readonly watermarked: boolean;
+  readonly text: string;
+} {
+  const canStrip =
+    typeof options.hostReleaseToken === 'string' &&
+    options.hostReleaseToken.length >= 16 &&
+    options.hostReleaseToken === options.expectedHostReleaseToken;
+  if (canStrip) {
+    return { watermarked: false, text: content };
+  }
+  return {
+    watermarked: true,
+    text: `> **[${DRAFT_WATERMARK}]** ${AI_ASSISTED_NOTICE}\n\n${content}`,
+  };
+}

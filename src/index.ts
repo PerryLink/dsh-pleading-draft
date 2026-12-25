@@ -13,6 +13,7 @@ import { loadRulesetFile } from './shared/memo.ts'
 export const name = 'dsh-pleading-draft'
 export const inject = ['tools']
 export { Config }
+export { DRAFT_WATERMARK, AI_ASSISTED_NOTICE, sealPleadingExport } from './v2-compliance-v2.ts'
 
 /** Tool id exposed to the model, and the row id in `cordis.patch.yml`. */
 export const TOOL_NAME = 'pleading_draft'
